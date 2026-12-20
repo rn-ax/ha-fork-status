@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: rn-ax/poppycock/.github/workflows/ha-integration-ci.yml@main
+    uses: rn-ax/poppycock/.github/workflows/ha-integration-ci.yml@bb89709386537e025d35561feb245b256a86de76 # main
     # fork_status has no entry yet in home-assistant/brands -- skip that
     # check rather than blocking CI on an unrelated community-repo PR.
     with:
